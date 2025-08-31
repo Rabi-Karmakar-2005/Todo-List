@@ -1,0 +1,265 @@
+*{
+    padding : 0;
+    margin : 0;
+    text-decoration: none;
+    font-family:cursive;
+    box-sizing:content-box;
+}
+
+body{   
+    height:100%;           /* Styling on body  */
+    width:100%;
+    background-image: url("notebook1.jpg");
+    background-repeat: no-repeat;
+    background-size:cover;
+}
+
+header{             /* Styling on heading */
+    height:60px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    font-size : 1.5rem;
+    filter:drop-shadow(10px 10px 10px black);
+}
+
+header div{
+    width:50%;
+}
+
+header div h1{
+    text-align: end;
+}
+
+header div{
+    width:50%;
+    display: flex;
+    justify-content: end;
+    align-items:center;
+}
+
+#background_slider{
+    height:30px;
+    padding: 0px 5px;
+    font-size:1rem;margin-right:2rem;
+    background-color:rgb(221, 147, 250);
+    border-radius:2rem; 
+    cursor: pointer;
+    border:none;
+    filter: drop-shadow(4px 4px 4px rgb(228, 170, 251));
+    color:rgb(251, 249, 249);
+} 
+
+/* Styling on input containers and their holder */
+#container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top:2rem;
+}
+
+#container div{
+    width:60%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+@media (max-width : 1150px){
+    header{
+        display:flex;
+        flex-direction:column-reverse;
+        margin-top:3rem;
+    }
+
+    header div h1{
+        text-align: center;
+        font-size:2rem;
+        margin-top:1rem;
+    }
+
+    header div{
+        justify-content: center;
+    }
+
+    #background_slider{
+        height:50px;
+        width:200px;
+        font-size:1.2rem;
+    }
+
+    #container div{
+        flex-wrap:wrap;
+    }
+
+    #container div input,#container div button{
+        margin-top: 10px;
+    }
+
+    body{
+        padding-bottom:100px;
+    }
+}
+
+.inp_purpose{
+    height:40px;
+    font-size:1.5rem;
+    padding : 0px 10px;
+    border-radius:1rem;
+    border:none;
+    border-top: 1.5px solid white;
+    border-bottom: 1.5px solid white;
+    color:white;
+    background:none;
+}
+
+.inp_purpose:focus{
+    outline: none;
+    border:none;
+    border-top: 1.5px solid white;
+    border-bottom: 1.5px solid white;
+}
+
+#todo_input{
+    width:30%;
+    min-width:240px;
+}
+
+#todo_input::placeholder{
+    color:white;
+}
+
+#todo_time{
+    width:15%;
+    min-width:140px;
+}
+
+#todo_date{
+    width:20%;
+    min-width:200px;
+}
+
+#todo_add{
+    height:45px;
+    width:150px;
+    font-size:1.5rem;
+    border-radius:1rem;
+    background-color:black;
+    color:white;
+    border:none;
+    overflow:hidden;
+    filter:drop-shadow(8px 8px 5px rgb(42, 42, 42));
+}
+
+#todo_add:hover{
+    background-color:rgb(35, 34, 34);
+    filter:drop-shadow(8px 8px 5px rgb(8, 8, 8));
+}
+
+#todo_add:active{
+    background-color:rgb(72, 72, 72);
+    filter:none;
+}
+
+@media (max-width : 450px){
+
+    #background_slider{
+        height:55px;
+        width:100%;
+        font-size:1.2rem;
+    }
+
+    .inp_purpose{
+        height:30px;
+        width:4rem;
+    }
+
+}
+
+
+/* Styling for showing the added todo */
+.show_todo{
+    display: flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.show_todo div{
+    width:60%;
+    display:grid;
+    grid-template-columns: 40% 15% 20% 15% 0%;
+    justify-content:center;
+    align-items:center;
+    padding : 1rem 10px;
+    font-size:1.5rem;
+    background-color:rgb(251, 249, 249);
+    margin-top:2rem;
+    border-radius:1rem;
+}
+
+.work{
+    color:blue;
+}
+
+.time{
+    color:rgb(254, 80, 80);
+}
+
+.date{
+    color:rgb(254, 80, 187);
+}
+
+.delete{
+    height:40px;
+    width:120px;
+    font-size:1.2rem;
+    border-radius:.8rem;
+    border:none;
+    filter:drop-shadow(10px 10px 10px rgb(7, 6, 6));
+    background-color: rgb(112, 57, 57);
+    color:white;
+}
+
+.delete:hover{
+    color:black;
+    background-color: rgb(205, 206, 207);
+    filter:drop-shadow(10px 10px 10px rgb(57, 57, 57));
+}
+
+
+@media (max-width : 450px){
+    .show_todo div{
+        display:flex;
+        flex-wrap: wrap;
+        flex-direction:column;
+        justify-content: start;
+    }
+
+    .work,.time,.date{
+        width:100%;
+    }
+
+    .delete{
+        margin-top:.5rem;
+    }
+}
+
+@media (max-width : 550px ){
+    .show_todo div{
+        display:flex;
+        flex-direction:column;
+        justify-content: start;
+        margin-bottom:0;
+        padding-bottom:0;
+    }
+
+    .work,.time,.date{
+        width:100%;
+    }
+
+    .delete{
+        margin-top:2rem;
+    }
+    
+}
